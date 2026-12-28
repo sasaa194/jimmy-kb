@@ -1,0 +1,4 @@
+interface:
+  display_name: "jimmy-kb（极米手环知识库向导）"
+  short_description: "5 步交互式初始化极米手环 Markdown 知识库并执行每日录音清洗、人物页与热词维护"
+  default_prompt: "请使用 $jimmy-kb 按照 5 步交互式向导，帮我确认极米 MCP 与存放目录，搭好每日录音清洗知识库。"
